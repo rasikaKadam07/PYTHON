@@ -1,24 +1,24 @@
-# 📝 To-Do List Application
+#  To-Do List Application
 
-## 📋 Project Overview
+##  Project Overview
 A comprehensive To-Do List application developed as a python project. This application helps users manage and organize their tasks efficiently with both Command-Line Interface (CLI) and Graphical User Interface (GUI) versions.
 
-## ✨ Features
+##  Features
 
 ### Core Features
-- ✅ Create, Read, Update, Delete tasks
-- 🎯 Set priority levels (High/Medium/Low)
-- 📊 Track task status (Pending/In Progress/Completed)
-- 📅 Add due dates and categories
-- 🔍 Search and filter tasks
-- 📈 View task statistics and completion rates
-- 💾 Automatic data persistence using JSON
+-  Create, Read, Update, Delete tasks
+-  Set priority levels (High/Medium/Low)
+-  Track task status (Pending/In Progress/Completed)
+-  Add due dates and categories
+-  Search and filter tasks
+-  View task statistics and completion rates
+-  Automatic data persistence using JSON
 
 ### Interface Options
 - **GUI Version**: User-friendly graphical interface with tkinter
 - **CLI Version**: Lightweight command-line interface
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - Python 3.7 or higher
@@ -54,7 +54,7 @@ A comprehensive To-Do List application developed as a python project. This appli
         └── README.md         # This file
 
 
-### 💻 Usage Guide
+###  Usage Guide
     GUI Version
         Add Task: Click "➕ Add Task" button → Fill details → Click "Save"
 
@@ -75,16 +75,16 @@ A comprehensive To-Do List application developed as a python project. This appli
     CLI Version
         text
         Main Menu Options:
-        1. ➕ Add New Task
-        2. 📋 View All Tasks
-        3. ✏️ Update Task
-        4. ❌ Delete Task
-        5. 🔍 Filter Tasks
-        6. 📊 View Statistics
-        7. 🏷️ Manage Categories
-        8. 💾 Save & Exit
+        1.  Add New Task
+        2.  View All Tasks
+        3.  Update Task
+        4.  Delete Task
+        5.  Filter Tasks
+        6.  View Statistics
+        7.  Manage Categories
+        8.  Save & Exit
 
-### 🎯 Features in Detail
+###  Features in Detail
 Task Management
     Title: Required field for task identification
 
@@ -109,7 +109,7 @@ Task Management
 
     Status breakdown
 
-## 🔧 Technical Details
+##  Technical Details
     Technologies Used
     Language: Python 3.7+
 
@@ -134,7 +134,7 @@ Task Management
 
     MVC-like architecture
 
-### 📊 Sample Output
+###  Sample Output
     #GUI Interface
     text
         [Main Window]
@@ -148,15 +148,15 @@ Task Management
                 📝 TO-DO LIST MANAGER - CLI VERSION
         ============================================================
 
-        📋 MAIN MENU:
-        1. ➕ Add New Task
-        2. 📋 View All Tasks
-        3. ✏️ Update Task
-        4. ❌ Delete Task
-        5. 🔍 Filter Tasks
-        6. 📊 View Statistics
-        7. 🏷️ Manage Categories
-        8. 💾 Save & Exit
+         MAIN MENU:
+        1.  Add New Task
+        2.  View All Tasks
+        3.  Update Task
+        4.  Delete Task
+        5.  Filter Tasks
+        6.  View Statistics
+        7.  Manage Categories
+        8.  Save & Exit
 
 
 ### Future Enhancements
